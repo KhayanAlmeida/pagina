@@ -76,13 +76,6 @@ const BenefitsSection = () => {
                   <p className="text-gray-600 text-sm">Calcule seu lucro automaticamente</p>
                 </div>
               </div>
-              <div className="flex items-start space-x-3">
-                <div className="h-2 w-2 bg-strawberry-red rounded-full mt-2"></div>
-                <div>
-                  <h4 className="font-semibold text-gray-900">Templates de Marketing</h4>
-                  <p className="text-gray-600 text-sm">Posts prontos para redes sociais</p>
-                </div>
-              </div>
             </div>
           </div>
         </div>
