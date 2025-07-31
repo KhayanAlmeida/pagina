@@ -86,7 +86,7 @@ const TestimonialsSection = () => {
               Seja a próxima história de sucesso! Comece hoje mesmo sua jornada no mundo dos morangos do amor.
             </p>
             <a 
-              href="https://seulinkdecompra.com"
+              href="https://pay.kiwify.com.br/PeSTug3"
               className="cta-button"
               target="_blank"
               rel="noopener noreferrer"
