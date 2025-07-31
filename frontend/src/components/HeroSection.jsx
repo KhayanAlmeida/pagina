@@ -46,8 +46,8 @@ const HeroSection = () => {
               <div className="text-gray-600">Garantia total</div>
             </div>
             <div className="flex flex-col items-center">
-              <div className="text-3xl font-bold strawberry-red">300%</div>
-              <div className="text-gray-600">Lucro por unidade</div>
+              <div className="text-3xl font-bold strawberry-red">Ilimitado</div>
+              <div className="text-gray-600">Acesso vitalício</div>
             </div>
             <div className="flex flex-col items-center">
               <div className="text-3xl font-bold strawberry-red">24h</div>
