@@ -26,7 +26,7 @@ const HeroSection = () => {
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
             <a 
-              href="https://seulinkdecompra.com"
+              href="https://pay.kiwify.com.br/PeSTug3"
               className="cta-button pulse-animation flex items-center space-x-2"
               target="_blank"
               rel="noopener noreferrer"
