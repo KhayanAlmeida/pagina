@@ -11,8 +11,8 @@ const BenefitsSection = () => {
     },
     {
       icon: <TrendingUp className="h-12 w-12 text-strawberry-red" />,
-      title: "Lucro de até 300% por unidade",
-      description: "Aprenda a precificar corretamente e maximize seus ganhos com margem de lucro alta."
+      title: "Receitas exclusivas e aprovadas",
+      description: "Fórmulas desenvolvidas e testadas por especialistas, garantindo sempre o melhor resultado."
     },
     {
       icon: <Shield className="h-12 w-12 text-strawberry-red" />,
