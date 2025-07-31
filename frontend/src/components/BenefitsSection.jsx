@@ -21,8 +21,8 @@ const BenefitsSection = () => {
     },
     {
       icon: <MessageCircle className="h-12 w-12 text-strawberry-red" />,
-      title: "Dicas de venda no WhatsApp e Instagram",
-      description: "Estratégias comprovadas para vender através das redes sociais e aumentar sua clientela."
+      title: "Dicas de vendas no Instagram",
+      description: "Estratégias comprovadas para vender através do Instagram e aumentar sua clientela."
     }
   ];
 
