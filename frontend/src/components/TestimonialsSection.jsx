@@ -45,7 +45,7 @@ const TestimonialsSection = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {testimonials.map((testimonial, index) => (
             <Card key={index} className="testimonial-card hover-lift bg-white border-gray-100 relative overflow-hidden">
-              <CardContent className="p-8">
+              <CardContent className="p-6">
                 <Quote className="h-8 w-8 text-strawberry-red mb-4 opacity-60" />
                 
                 <div className="flex items-center mb-4">
@@ -54,26 +54,24 @@ const TestimonialsSection = () => {
                   ))}
                 </div>
                 
-                <p className="text-gray-700 mb-6 leading-relaxed italic">
-                  "{testimonial.text}"
-                </p>
+                {/* Screenshot da conversa */}
+                <div className="mb-6">
+                  <img 
+                    src={testimonial.image} 
+                    alt={`Conversa com ${testimonial.name}`}
+                    className="w-full max-w-sm mx-auto rounded-lg shadow-md border border-gray-200"
+                  />
+                </div>
                 
-                <div className="bg-soft-pink p-4 rounded-lg mb-6">
+                <div className="bg-soft-pink p-4 rounded-lg mb-4">
                   <p className="text-sm font-semibold text-gray-800">
-                    📈 Resultado: {testimonial.result}
+                    📈 {testimonial.result}
                   </p>
                 </div>
                 
-                <div className="flex items-center">
-                  <img 
-                    src={testimonial.image} 
-                    alt={testimonial.name}
-                    className="w-12 h-12 rounded-full object-cover mr-4"
-                  />
-                  <div>
-                    <h4 className="font-semibold text-gray-900">{testimonial.name}</h4>
-                    <p className="text-gray-600 text-sm">{testimonial.location}</p>
-                  </div>
+                <div className="text-center">
+                  <h4 className="font-semibold text-gray-900 text-lg">{testimonial.name}</h4>
+                  <p className="text-gray-600 text-sm">{testimonial.location}</p>
                 </div>
               </CardContent>
             </Card>
