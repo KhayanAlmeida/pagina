@@ -91,7 +91,7 @@ const Footer = () => {
             </div>
             <div className="text-center">
               <a 
-                href="https://seulinkdecompra.com"
+                href="https://pay.kiwify.com.br/PeSTug3"
                 className="cta-button text-sm px-6 py-3"
                 target="_blank"
                 rel="noopener noreferrer"
