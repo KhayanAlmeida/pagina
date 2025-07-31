@@ -61,7 +61,7 @@ const BenefitsSection = () => {
             <h3 className="text-2xl font-bold text-gray-900 mb-4">
               🍓 Bônus Exclusivos Inclusos
             </h3>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
               <div className="flex items-start space-x-3">
                 <div className="h-2 w-2 bg-strawberry-red rounded-full mt-2"></div>
                 <div>
