@@ -24,6 +24,15 @@ const HeroSection = () => {
             com acabamento perfeito
           </p>
           
+          {/* Imagem dos morangos do amor */}
+          <div className="mb-8">
+            <img 
+              src="https://customer-assets.emergentagent.com/job_descomplicando/artifacts/4juxi4mn_IMG_9251.JPG" 
+              alt="Morangos do amor perfeitos"
+              className="w-full max-w-md mx-auto rounded-2xl shadow-2xl hover:scale-105 transition-transform duration-300"
+            />
+          </div>
+          
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
             <a 
               href="https://pay.kiwify.com.br/PeSTug3"
