@@ -10,7 +10,7 @@ const HeroSection = () => {
             {[...Array(5)].map((_, i) => (
               <Star key={i} className="h-6 w-6 text-yellow-400" fill="currentColor" />
             ))}
-            <span className="ml-2 text-gray-600 font-medium">Mais de 500 alunas satisfeitas</span>
+            <span className="ml-2 text-gray-600 font-medium">Mais de 300 alunas satisfeitas</span>
           </div>
           
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 text-shadow leading-tight">
