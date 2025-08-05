@@ -13,7 +13,7 @@ const Footer = () => {
             </div>
             <p className="text-gray-300 mb-6 leading-relaxed">
               Transformando vidas através da arte doce dos morangos do amor. 
-              Mais de 500 alunas já descobriram o segredo do sucesso com nossos cursos.
+              Mais de 300 alunas já descobriram o segredo do sucesso com nossos cursos.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="text-gray-300 hover:text-strawberry-red transition-colors">
