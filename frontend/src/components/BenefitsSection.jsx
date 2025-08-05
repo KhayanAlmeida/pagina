@@ -66,7 +66,7 @@ const BenefitsSection = () => {
                   className="w-full max-w-xs mx-auto rounded-lg shadow-lg hover:scale-105 transition-transform duration-300"
                 />
                 <h4 className="font-semibold text-gray-900 mt-3 text-lg">Maracujá do Amor</h4>
-                <p className="text-gray-600 text-sm">Receita exclusiva com acabamento dourado</p>
+                <p className="text-gray-600 text-sm">Domine a técnica secreta do Maracujá do Amor e encante seus clientes com um produto irresistível!</p>
               </div>
               
               <div className="text-center">
@@ -76,7 +76,7 @@ const BenefitsSection = () => {
                   className="w-full max-w-xs mx-auto rounded-lg shadow-lg hover:scale-105 transition-transform duration-300"
                 />
                 <h4 className="font-semibold text-gray-900 mt-3 text-lg">Chocolate do Amor</h4>
-                <p className="text-gray-600 text-sm">Técnica profissional com morango fresco</p>
+                <p className="text-gray-600 text-sm">Um diferencial pra você ir além do que a maioria das confeiteiras estão fazendo</p>
               </div>
             </div>
             
