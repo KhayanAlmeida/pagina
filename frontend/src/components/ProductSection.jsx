@@ -65,10 +65,10 @@ const ProductSection = () => {
                       <Play className="h-12 w-12 text-strawberry-red ml-1" fill="currentColor" />
                     </div>
                     <h3 className="text-2xl font-bold text-gray-800 mb-2">
-                      Vídeo de Apresentação
+                      Curso Completo
                     </h3>
                     <p className="text-gray-600">
-                      Conheça o curso e veja resultados reais
+                      Domine a arte dos morangos do amor
                     </p>
                   </div>
                 </div>
