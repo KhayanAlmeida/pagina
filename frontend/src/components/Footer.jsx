@@ -9,7 +9,7 @@ const Footer = () => {
           <div className="md:col-span-2">
             <div className="flex items-center space-x-2 mb-6">
               <span className="text-2xl">🍓</span>
-              <span className="text-2xl font-bold">Descomplicando morangos do amor</span>
+              <span className="text-2xl font-bold">Descomplicando Morangos Do Amor</span>
             </div>
             <p className="text-gray-300 mb-6 leading-relaxed">
               Transformando vidas através da arte doce dos morangos do amor. 
