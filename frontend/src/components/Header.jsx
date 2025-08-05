@@ -8,7 +8,7 @@ const Header = () => {
         <div className="flex justify-between items-center py-4">
           <div className="flex items-center space-x-2">
             <span className="text-2xl">🍓</span>
-            <span className="text-2xl font-bold strawberry-red">Descomplicando morangos do amor</span>
+            <span className="text-2xl font-bold strawberry-red">Descomplicando Morangos Do Amor</span>
           </div>
           <nav className="hidden md:flex space-x-8">
             <a href="#beneficios" className="text-gray-700 hover:text-strawberry-red transition-colors">
