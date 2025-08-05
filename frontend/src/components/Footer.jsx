@@ -8,8 +8,8 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="md:col-span-2">
             <div className="flex items-center space-x-2 mb-6">
-              <Heart className="h-8 w-8 text-strawberry-red" fill="currentColor" />
-              <span className="text-2xl font-bold">Morangos do Amor</span>
+              <span className="text-2xl">🍓</span>
+              <span className="text-2xl font-bold">Descomplicando morangos do amor</span>
             </div>
             <p className="text-gray-300 mb-6 leading-relaxed">
               Transformando vidas através da arte doce dos morangos do amor. 
