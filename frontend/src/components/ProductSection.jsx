@@ -1,5 +1,5 @@
 import React from 'react';
-import { Play, Clock, Users, Award } from 'lucide-react';
+import { Play, MessageCircle, Award } from 'lucide-react';
 
 const ProductSection = () => {
   return (
