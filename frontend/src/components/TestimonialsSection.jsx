@@ -81,7 +81,7 @@ const TestimonialsSection = () => {
         <div className="text-center mt-16">
           <div className="bg-gradient-to-r from-pink-50 to-red-50 rounded-2xl p-8 max-w-4xl mx-auto">
             <h3 className="text-2xl font-bold text-gray-900 mb-4">
-              Junte-se a mais de <span className="strawberry-red">500 alunas</span> satisfeitas
+              Junte-se a mais de <span className="strawberry-red">300 alunas</span> satisfeitas
             </h3>
             <p className="text-gray-700 mb-6">
               Seja a próxima história de sucesso! Comece hoje mesmo sua jornada no mundo dos morangos do amor.
