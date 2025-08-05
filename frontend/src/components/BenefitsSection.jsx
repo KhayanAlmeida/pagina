@@ -18,11 +18,6 @@ const BenefitsSection = () => {
       icon: <Shield className="h-12 w-12 text-strawberry-red" />,
       title: "Técnica para casquinha crocante",
       description: "Segredo profissional para casquinha que não mela e mantém a crocância por mais tempo."
-    },
-    {
-      icon: <MessageCircle className="h-12 w-12 text-strawberry-red" />,
-      title: "Dicas de vendas no Instagram",
-      description: "Estratégias comprovadas para vender através do Instagram e aumentar sua clientela."
     }
   ];
 
