@@ -33,7 +33,7 @@ const BenefitsSection = () => {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {benefits.map((benefit, index) => (
             <Card key={index} className="benefit-card hover-lift p-6 text-center bg-white border-gray-100">
               <CardContent className="p-0">
