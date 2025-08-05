@@ -26,16 +26,9 @@ const ProductSection = () => {
                 </div>
               </div>
               <div className="flex items-center space-x-3">
-                <Clock className="h-8 w-8 text-strawberry-red" />
+                <MessageCircle className="h-8 w-8 text-strawberry-red" />
                 <div>
-                  <div className="font-semibold text-gray-900">4 horas de conteúdo</div>
-                  <div className="text-gray-600 text-sm">Aprenda no seu ritmo</div>
-                </div>
-              </div>
-              <div className="flex items-center space-x-3">
-                <Users className="h-8 w-8 text-strawberry-red" />
-                <div>
-                  <div className="font-semibold text-gray-900">Grupo VIP</div>
+                  <div className="font-semibold text-gray-900">Suporte no WhatsApp</div>
                   <div className="text-gray-600 text-sm">Suporte direto</div>
                 </div>
               </div>
